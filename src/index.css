@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply font-sans text-brand-dark bg-beige-50;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { @apply bg-beige-100; }
+  ::-webkit-scrollbar-thumb { @apply bg-beige-400 rounded-full; }
+}
+
+@layer components {
+  /* Eyebrow label used across sections */
+  .eyebrow {
+    @apply text-2xs font-sans font-500 tracking-widest3 uppercase text-brand-gray;
+  }
+
+  /* Section heading style */
+  .section-heading {
+    @apply font-serif text-4xl md:text-5xl font-light text-brand-dark leading-tight;
+  }
+
+  /* Pill-style category badge */
+  .badge {
+    @apply inline-block px-3 py-1 text-2xs tracking-widest uppercase font-sans rounded-full;
+  }
+
+  /* Input shared style */
+  .input-base {
+    @apply w-full border border-brand-line bg-white px-4 py-3 text-sm font-sans
+           text-brand-dark placeholder-brand-light
+           focus:outline-none focus:border-brand-gray transition-colors duration-200;
+  }
+}
+
+@layer utilities {
+  .font-500 { font-weight: 500; }
+  .clip-hero { clip-path: inset(0); }
+}
